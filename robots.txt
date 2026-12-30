@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://riderdiscriminate.github.io/elden-ring-trainer-infinite-hp-fp-stamina-pla/sitemap.xml
